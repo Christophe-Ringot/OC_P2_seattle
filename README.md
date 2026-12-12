@@ -168,8 +168,8 @@ Les données sont incluses dans le dépôt et aucun GPU n'est nécessaire.
 ### 1. Cloner le dépôt
 
 ```bash
-git clone https://github.com/Christophe-Ringot/OC_P3_seattle.git
-cd OC_P3_seattle
+git clone https://github.com/Christophe-Ringot/OC_P3_Prediction_Energie_Batiments.git
+cd OC_P3_Prediction_Energie_Batiments
 ```
 
 ### 2. Installer les dépendances
